@@ -4,6 +4,8 @@ A small digital health side project exploring how short learning experiences can
 
 The idea is to create a simple and calm space to learn about health at your own pace.
 
+[View live demo ↗](https://health-in-minutes.vercel.app/)
+
 ## Preview
 
 ![Illustrative product preview of Health in Minutes — Explore, Lesson and My learning](assets/preview.webp)
