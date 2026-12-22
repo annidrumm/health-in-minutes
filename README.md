@@ -23,7 +23,9 @@ The design focuses on clarity, accessibility and consistency throughout the lear
 
 The interactive prototype includes three data states: getting started, in progress and completed courses.
 
-During iterative testing, I refined the progress indicators, navigation and course library to improve orientation and support different learning behaviours.
+I kept the scope focused on learning and orientation rather than adding social features or a points system. While refining the prototype, I improved the progress indicators, navigation and course library to make the different learning states clearer.
+
+A next step would be to test whether people can find and start a lesson independently, understand its content and return to it later. Completion, perceived clarity and qualitative feedback could guide another iteration.
 
 ## Tech Stack
 
