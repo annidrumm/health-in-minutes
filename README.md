@@ -25,7 +25,7 @@ The interactive prototype includes three data states: getting started, in progre
 
 I kept the scope focused on learning and orientation rather than adding social features or a points system. While refining the prototype, I improved the progress indicators, navigation and course library to make the different learning states clearer.
 
-A next step would be to test whether people can find and start a lesson independently, understand its content and return to it later. Completion, perceived clarity and qualitative feedback could guide another iteration.
+A next step would be to test whether people can find and start a lesson independently, understand its content and return to it later. I would look at whether people complete the lessons and how easy the content is to understand.
 
 ## Tech Stack
 
