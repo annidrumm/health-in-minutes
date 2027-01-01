@@ -1,67 +1,81 @@
 # Health in Minutes
 
-A small digital health side project exploring how short learning experiences can make health education more accessible.
+*Small steps for everyday health.*
 
-The idea is to help people build a foundation for their health in small, realistic steps — not only on days when they have plenty of energy, but also when everyday life feels more demanding.
+A personal digital health project exploring how accessible health education and small, practical suggestions can help people build a foundation for their health that fits into everyday life.
 
-[View live demo ↗](https://health-in-minutes.vercel.app/)
+[View live demo](https://health-in-minutes.vercel.app/)
 
 ## Preview
 
-![Illustrative product preview of Health in Minutes — Explore, Lesson and My learning](assets/preview.webp)
+![Illustrative Health in Minutes 2.0 product cover](assets/preview.webp)
 
 ## Product idea
 
-Health information can feel overwhelming. I wanted to explore whether short, understandable lessons could help people learn at their own pace and find small ideas that fit into their daily lives.
+Knowing what is good for our health does not always make it easier to put it into practice.
 
-The prototype focuses on people who want to learn more about health without having to commit to long courses or fixed goals.
+I wanted to explore how digital tools could support people in building realistic health habits, not only on days when they have plenty of energy, but also when everyday life feels more demanding.
+
+## From learning to everyday action
+
+The first version of Health in Minutes focused on short, accessible learning experiences. Version 2.0 connects health knowledge with practical suggestions based on the time people have available and their current situation.
 
 ## Features
 
-- Short learning units on sleep, stress and everyday movement
+- Nine short lessons on sleep, stress and everyday movement
+- 36 practical everyday suggestions
+- Recommendations based on available time and context
+- Optional gentle alternatives
+- Saved ideas for later
 - Optional knowledge checks
-- Personal learning progress and a course overview
-- The ability to resume unfinished courses and revisit completed lessons
+- Personal learning progress
+- Simulated reminders
 
 ## Demo states
 
-The interactive prototype includes three data states to show how the experience changes as people learn.
+The interactive prototype includes three fictional usage states:
 
-- **Getting started:** Explore topics and begin the first course without previous progress.
-- **In progress:** Resume more than one started course and see how many lessons are completed.
-- **Completed course:** Review finished courses while keeping other topics available.
+- New user
+- Returning user
+- All courses completed
 
-## Product decisions & iterations
+Progress and saved ideas are retained when switching between scenarios within the current session.
 
-I kept the scope focused on health education rather than adding social features, points or fixed performance goals.
+## Product decisions
 
-While testing the prototype, I noticed that it could become harder to find your way around when several courses had been started or completed. I refined the progress indicators, navigation and course library so that people can return to unfinished courses and still access completed content.
+The experience is designed to reduce unnecessary interactions and avoid additional pressure.
+
+I deliberately kept the number of filters small and left out streaks, points and mandatory daily goals. Users can explore, learn, save ideas or simply take a break.
+
+Recommendations use predefined content rather than AI-generated personal health advice.
+
+## Testing and iteration
+
+The prototype was refined through iterative design reviews, mobile testing and automated functional checks covering recommendations, saved ideas, course progress and navigation.
+
+Formal user research has not yet been conducted.
 
 ## Next steps
 
-In future user tests, I would like to explore whether people can:
+- Qualitative user testing with three to four participants
+- Evaluation of recommendation relevance and ease of use
+- Further accessibility testing
+- Professional review of health-related content
 
-- Find and start a suitable lesson independently.
-- Understand the learning content.
-- Return to a course they have started.
-- Find the content useful and realistic for everyday life.
-
-Lesson completion and feedback on clarity could provide initial insights. These are proposed measures, not results from completed user research.
-
-Before a real product launch, the health content would need a professional review.
-
-[Read the product case study in my portfolio](https://annidrumm.vercel.app/#work)
-
-## Tech Stack
+## Tech stack
 
 HTML · CSS · JavaScript
 
-## Getting Started
+## Getting started
 
-Open `index.html` in a browser. No installation, API key or backend required.
+Open `index.html` in a browser. No backend, API key or installation is required.
 
 ## About
 
-A personal portfolio project exploring health literacy, microlearning and user-centred product design in digital health.
+An independent portfolio project exploring health literacy, everyday health promotion and user-centred product management.
 
-The demo starts with fictional progress data. Changes are limited to the current session and reset when switching scenarios. The learning content references publicly available health information from NIH, MedlinePlus, WHO and CDC. The prototype does not provide individual medical advice.
+Learning content references publicly available health information from NIH, MedlinePlus, WHO and CDC.
+
+The prototype uses fictional demo data and session-based progress. It does not provide individual medical advice.
+
+[Read the product case study in my portfolio](https://annidrumm.vercel.app/#work)
