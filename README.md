@@ -55,10 +55,13 @@ The prototype was refined through iterative design reviews, mobile testing and a
 
 Formal user research has not yet been conducted.
 
-## Next steps
+## Possible next steps
 
-- Qualitative user testing with three to four participants
-- Evaluation of recommendation relevance and ease of use
+This is a personal portfolio project, not a planned product launch. If the opportunity arises, I would like to try the prototype with one to three people to gather initial feedback on the relevance of the suggestions and ease of use. This would not constitute formal validation.
+
+For real-world use, further work would be needed, including:
+
+- More extensive user research
 - Further accessibility testing
 - Professional review of health-related content
 
