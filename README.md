@@ -6,6 +6,10 @@ A personal digital health project exploring how accessible health education and 
 
 [View live demo](https://health-in-minutes.vercel.app/)
 
+## Version
+
+Current product version: **2.0.0**. The app displays the version at the end of the page content. Preview deployments additionally show the Git branch and short commit SHA when provided by Vercel. The version is maintained in `version.js`; update it for product releases, and use the build identifier to distinguish individual changes within a version.
+
 ## Preview
 
 ![Illustrative Health in Minutes 2.0 product cover](assets/preview.webp)

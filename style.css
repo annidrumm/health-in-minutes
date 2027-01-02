@@ -26,3 +26,6 @@ html{scroll-padding-bottom:85px}.phone>.footer{margin:0;padding:0 16px 16px;text
 
 /* Continuous clock arc with rounded ends; fallback above for older browsers. */
 @supports (background:conic-gradient(transparent 0deg 90deg,#5B9192 90deg 360deg)) and ((mask-image:radial-gradient(circle,#000,transparent)) or (-webkit-mask-image:radial-gradient(circle,#000,transparent))){.brand-clock .ring{border:0;transform:none;background:conic-gradient(transparent 0deg 90deg,#5B9192 90deg 360deg);-webkit-mask-image:radial-gradient(circle closest-side,transparent calc(100% - 2.7px),#000 calc(100% - 2.4px),#000 98%,transparent 100%);mask-image:radial-gradient(circle closest-side,transparent calc(100% - 2.7px),#000 calc(100% - 2.4px),#000 98%,transparent 100%)}.brand-clock .ring::before,.brand-clock .ring::after{content:"";position:absolute;background:#5B9192;width:2.5px;height:2.5px;border-radius:50%}.brand-clock .ring::before{top:0;left:calc(50% - 1.25px)}.brand-clock .ring::after{right:0;top:calc(50% - 1.25px)}}
+
+.prototype-version{font-size:12px;line-height:1.5;color:#435C60;text-align:center;overflow-wrap:anywhere;letter-spacing:normal;font-weight:400}.prototype-version span{display:block}
+.phone>.prototype-version{margin:0;padding:0 16px 14px}
