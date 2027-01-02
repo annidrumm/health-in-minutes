@@ -27,5 +27,30 @@ html{scroll-padding-bottom:85px}.phone>.footer{margin:0;padding:0 16px 16px;text
 /* Continuous clock arc with rounded ends; fallback above for older browsers. */
 @supports (background:conic-gradient(transparent 0deg 90deg,#5B9192 90deg 360deg)) and ((mask-image:radial-gradient(circle,#000,transparent)) or (-webkit-mask-image:radial-gradient(circle,#000,transparent))){.brand-clock .ring{border:0;transform:none;background:conic-gradient(transparent 0deg 90deg,#5B9192 90deg 360deg);-webkit-mask-image:radial-gradient(circle closest-side,transparent calc(100% - 2.7px),#000 calc(100% - 2.4px),#000 98%,transparent 100%);mask-image:radial-gradient(circle closest-side,transparent calc(100% - 2.7px),#000 calc(100% - 2.4px),#000 98%,transparent 100%)}.brand-clock .ring::before,.brand-clock .ring::after{content:"";position:absolute;background:#5B9192;width:2.5px;height:2.5px;border-radius:50%}.brand-clock .ring::before{top:0;left:calc(50% - 1.25px)}.brand-clock .ring::after{right:0;top:calc(50% - 1.25px)}}
 
-.prototype-version{font-size:12px;line-height:1.5;color:#435C60;text-align:center;overflow-wrap:anywhere;letter-spacing:normal;font-weight:400}.prototype-version span{display:block}
-.phone>.prototype-version{margin:0;padding:0 16px 14px}
+
+
+.prototype-dock{--version-bg:#ecece2;--version-ink:#40554a;--version-line:#d6d9cd}
+.prototype-version{background:var(--version-bg);color:var(--version-ink);font:400 12px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;text-align:center;letter-spacing:normal;display:flex;flex-direction:column-reverse;border-top:1px solid var(--version-line);padding-bottom:env(safe-area-inset-bottom,0px);min-width:0}
+.prototype-version-label{margin:0;padding:4px 12px;color:inherit;font:inherit;overflow-wrap:anywhere}
+.prototype-version-toggle{width:100%;min-height:44px;display:flex;align-items:center;justify-content:center;gap:8px;padding:4px 12px;color:inherit;background:transparent;border:0;font:inherit;overflow-wrap:anywhere}
+.prototype-chevron{width:7px;height:7px;flex-shrink:0;border-top:1.6px solid currentColor;border-left:1.6px solid currentColor;transform:rotate(45deg);margin-top:4px}
+.prototype-version-toggle[aria-expanded=true] .prototype-chevron{transform:rotate(225deg);margin-top:-4px}
+.prototype-build-panel[hidden]{display:none}
+.prototype-build-panel{text-align:left;overflow:auto;max-height:min(40vh,280px);max-height:min(40dvh,280px);padding:12px 18px;border-bottom:1px solid var(--version-line);color:inherit;overscroll-behavior:contain}
+.prototype-build-panel h2{margin:0 0 8px;font:600 14px/1.4 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:inherit;letter-spacing:normal}
+.prototype-build-panel dl{margin:0 0 8px;display:grid;gap:4px}
+.prototype-build-panel dl>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:10px;align-items:baseline}
+.prototype-build-panel dt,.prototype-build-panel dd{margin:0;font:inherit;overflow-wrap:anywhere;user-select:text}
+.prototype-build-panel dd{text-align:right;font-weight:600}
+.prototype-copy{min-height:44px;width:100%;border:1px solid currentColor;border-radius:8px;background:transparent;color:inherit;font:600 12px/1.4 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;cursor:pointer;padding:7px}
+.prototype-copy-status{margin:4px 0 0;font:inherit;color:inherit}
+.prototype-copy-status:empty{display:none}
+.prototype-version button:focus-visible{outline:2px solid currentColor;outline-offset:-3px}
+
+.prototype-dock{--version-bg:#e5ecea;--version-ink:#435c60;--version-line:#cfdbd9;position:fixed;left:50%;transform:translateX(-50%);bottom:0;z-index:5;background:var(--paper);border-radius:0 0 25px 25px;overflow:hidden;width:min(calc(100% - 40px),530px)}
+.prototype-dock .nav{position:static;bottom:auto;padding-bottom:8px;border-radius:0;box-shadow:none}
+html{scroll-padding-bottom:calc(var(--prototype-dock-height,120px) + 12px)}
+.screen{scroll-margin-bottom:calc(var(--prototype-dock-height,120px) + 12px)}
+.phone{padding-bottom:var(--prototype-dock-height,120px)}
+@media(max-width:600px){.prototype-dock{width:calc(100% - 20px);border-radius:0}}
+@media(min-width:700px){.prototype-dock{width:min(calc(100% - 40px),880px)}}
